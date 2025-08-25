@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Sitio con Bulma</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <!-- <a class="navbar-item" href="#">
+      <img src="imagen/feliz.png" alt="Logo" width="150" height="auto">
+      </a> -->
+      <figure class="image is-64x64">
+         <img src="imagen/feliz.png" alt="Logo">
+      </figure>
+
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navMenu" class="navbar-menu">
+      <div class="navbar-start">
+        <a class="navbar-item" href="#"> Inicio </a>
+        <a class="navbar-item" href="#"> Acerca de </a>
+        <a class="navbar-item" href="#"> Contacto </a>
+      </div>
+      <div class="navbar-end">
+        <div class="navbar-item">
+          <div class="buttons">
+            <a class="button is-primary"> Iniciar sesión </a>
+            <button class="button is-light" id="modoOscuroToggle">🌙</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sección principal -->
+  <section class="section">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-half">
+          <div class="box">
+            <h2 class="title is-4 has-text-centered"> Formulario de Contacto </h2>
+            <form method="POST">
+              <div class="field">
+                <label class="label" for="nombre"> Nombre </label>
+                <div class="control has-icons-left">
+                  <input class="input" type="text" id="nombre" name="nombre" required  placeholder="Ej: Mengano Fulanito">
+                  <span class="icon is-small is-left">
+                    <i class="fas fa-user"></i>
+                  </span>
+                </div>
+              </div>
+
+             <div class="field">
+                 <p class="control has-icons-left has-icons-right">
+                 <input class="input" type="email" placeholder="Email">
+                 <span class="icon is-small is-left">
+                     <i class="fas fa-envelope"></i>
+                 </span>
+                 <span class="icon is-small is-right">
+                     <i class="fas fa-check"></i>
+                 </span>
+                 </p>
+             </div>
+             <div class="field">
+               <p class="control has-icons-left">
+               <input class="input" type="password" placeholder="Contraseña">
+               <span class="icon is-small is-left">
+                 <i class="fas fa-lock"></i>
+               </span>
+               </p>
+             </div>
+             <div class="field">
+               <p class="control has-icons-left">
+               <input class="input" type="password" placeholder="Confirmar contraseña">
+               <span class="icon is-small is-left">
+                 <i class="fas fa-lock"></i>
+               </span>
+               </p>
+             </div>
+
+            <div class="field">
+                <label class="label" for="mensaje"> Mensaje </label>
+                <div class="control">
+                  <textarea class="textarea" id="mensaje" name="mensaje" required></textarea>
+                </div>
+             </div>
+             <div class="field is-grouped is-grouped-centered">
+                <p class="control">
+                 <button class="button is-primary">
+                   <span class="icon"><i class="fas fa-paper-plane"></i></span>
+                   <span>Enviar</span>
+                 </button>
+                </p>
+                <p class="control">
+                <button class="button is-danger is-outlined">
+                  <span class="icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                  </span>
+                  <span>Eliminar</span>
+                </button>
+                </p>
+             </div>   
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
